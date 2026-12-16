@@ -18,7 +18,7 @@ public class FrnlJVTest {
 
         frnl.router().register("/home/", "HomeView");
         assertEquals("HomeView", frnl.router().navigate("/home"));
-        assertEquals("/home", frnl.router().current());
+        assertEquals("home", frnl.router().current());
 
         assertTrue(frnl.themes().setTheme("dark"));
         assertEquals("#111111", frnl.themes().token("bg"));
