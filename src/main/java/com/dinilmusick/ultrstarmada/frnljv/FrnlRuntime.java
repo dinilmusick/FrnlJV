@@ -2,7 +2,7 @@ package com.dinilmusick.ultrstarmada.frnljv;
 
 import com.dinilmusick.ultrstarmada.gutjv.GutStrings;
 import com.dinilmusick.ultrstarmada.gutjv.GutUrls;
-import com.dinilmusick.ultrstarmada.krnljv.ServiceRuntime;
+import com.dinilmusick.ultrstarmada.krnljv.KernelRegistry;
 import java.util.*;
 import java.util.function.Consumer;
 
@@ -75,14 +75,14 @@ public class FrnlRuntime {
         return errs;
     }
 
-    private final ServiceRuntime runtime = new ServiceRuntime();
+    private final KernelRegistry kernel = new KernelRegistry();
     private final ComponentRegistry registry = new ComponentRegistry();
     private final FrontendStore store = new FrontendStore();
     private final Router router = new Router();
     private final ThemeManager themes = new ThemeManager();
     private final List<String> mounted = new ArrayList<>();
 
-    public ServiceRuntime runtime() { return runtime; }
+    public KernelRegistry kernel() { return kernel; }
     public ComponentRegistry registry() { return registry; }
     public FrontendStore store() { return store; }
     public Router router() { return router; }
